@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景圆形 -->
+  <circle cx="128" cy="128" r="120" fill="#4299E1"/>
+  
+  <!-- 血糖监测图标 - 心电图波形 -->
+  <path d="M 50 128 L 80 128 L 95 80 L 110 176 L 125 128 L 140 128 L 155 90 L 170 166 L 185 128 L 206 128" 
+        stroke="white" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- 血滴符号 -->
+  <path d="M 128 50 C 128 50 100 90 100 110 C 100 126 113 140 128 140 C 143 140 156 126 156 110 C 156 90 128 50 128 50 Z" 
+        fill="white" opacity="0.9"/>
+</svg>

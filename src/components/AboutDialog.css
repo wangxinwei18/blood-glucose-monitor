@@ -1,0 +1,228 @@
+.about-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.about-dialog {
+  background: white;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 500px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.about-header {
+  padding: 12px 24px;
+  display: flex;
+  justify-content: flex-end;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: white;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: background 0.2s;
+  z-index: 10; /* 确保按钮在最上层 */
+}
+
+.close-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.about-body {
+  padding: 30px 24px 20px;
+  text-align: center;
+}
+
+.about-logo {
+  margin-bottom: 20px;
+}
+
+.logo-icon {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.about-logo h2 {
+  margin: 0;
+  font-size: 22px;
+  color: #333;
+  font-weight: 600;
+}
+
+.version {
+  margin: 6px 0 0 0;
+  font-size: 13px;
+  color: #666;
+}
+
+.divider {
+  height: 1px;
+  background: #e0e0e0;
+  margin: 20px 0;
+}
+
+.about-description {
+  margin-bottom: 20px;
+}
+
+.about-description p {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.about-features {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.about-features h4 {
+  margin: 0 0 12px 0;
+  font-size: 16px;
+  color: #333;
+  font-weight: 600;
+}
+
+.about-features ul {
+  margin: 0;
+  padding-left: 20px;
+  list-style: none;
+}
+
+.about-features li {
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.about-tech {
+  margin-bottom: 20px;
+}
+
+.about-tech h4 {
+  margin: 0 0 12px 0;
+  font-size: 16px;
+  color: #333;
+  font-weight: 600;
+}
+
+.tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.tag {
+  padding: 6px 12px;
+  background: #f0f2ff;
+  color: #667eea;
+  border-radius: 16px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.about-copyright {
+  margin-bottom: 16px;
+}
+
+.about-copyright p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.about-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+}
+
+.about-links a {
+  color: #667eea;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.about-links a:hover {
+  color: #764ba2;
+  text-decoration: underline;
+}
+
+.about-links span {
+  color: #ccc;
+}
+
+.about-footer {
+  padding: 16px 24px;
+  border-top: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: center;
+  background: #f8f9fa;
+}
+
+.btn {
+  padding: 10px 32px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .about-dialog {
+    width: 95%;
+  }
+
+  .about-body {
+    padding: 24px 16px;
+  }
+
+  .logo-icon {
+    font-size: 48px;
+  }
+
+  .about-logo h2 {
+    font-size: 20px;
+  }
+}

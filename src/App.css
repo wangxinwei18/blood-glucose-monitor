@@ -1,0 +1,627 @@
+/* 全局样式重置 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Microsoft YaHei', Arial, sans-serif;
+  background-color: #f0f2f5;
+  color: #2c3e50;
+}
+
+/* 容器样式 */
+.container {
+  max-width: 1400px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* 标题样式 */
+.screen-title h1 {
+  color: #2c3e50;
+  text-align: center;
+  margin-bottom: 5px;
+  font-size: 20px;
+}
+
+.screen-title .subtitle {
+  text-align: center;
+  color: #7f8c8d;
+  margin-bottom: 20px;
+  font-size: 13px;
+}
+
+/* 头部按钮区域 */
+.header-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.btn-small {
+  padding: 6px 14px;
+  font-size: 12px;
+}
+
+/* 按钮样式 */
+.btn {
+  background-color: #667eea;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 5px;
+  font-size: 13px;
+  transition: all 0.2s;
+}
+
+.btn:hover {
+  background-color: #5a67d8;
+  transform: translateY(-1px);
+}
+
+/* 导出PDF按钮 - 更醒目的样式 */
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  font-weight: 600;
+  box-shadow: 0 2px 4px rgba(102, 126, 234, 0.3);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #5a67d8 0%, #6b46c1 100%);
+  box-shadow: 0 4px 8px rgba(102, 126, 234, 0.4);
+}
+
+.btn-print {
+  background-color: #28a745;
+}
+
+.btn-print:hover {
+  background-color: #218838;
+}
+
+/* 上传区域样式 */
+.upload-area {
+  border: 2px dashed #667eea;
+  border-radius: 12px;
+  padding: 25px;
+  text-align: center;
+  margin-bottom: 25px;
+  background-color: #f8f9ff;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+
+.upload-area:hover {
+  background-color: #e0e7ff;
+  border-color: #5a67d8;
+}
+
+.upload-area.drag-over {
+  background-color: #e0e7ff;
+  border-color: #5a67d8;
+}
+
+/* 加载状态 */
+.upload-area.loading {
+  border-style: solid;
+  border-color: #667eea;
+  background-color: #f0f4ff;
+  cursor: wait;
+}
+
+/* 旋转动画 */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* 月份选择器 */
+.month-selector {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 15px 0;
+  padding: 10px;
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  flex-wrap: wrap;
+}
+
+.month-selector select {
+  padding: 7px 14px;
+  font-size: 13px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  background-color: white;
+}
+
+/* 筛选模式切换 */
+.filter-mode-toggle {
+  display: flex;
+  gap: 4px;
+  background: #e8eaf6;
+  border-radius: 8px;
+  padding: 3px;
+}
+
+.mode-btn {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  background: transparent;
+  color: #5a67d8;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+
+.mode-btn:hover {
+  background: rgba(255,255,255,0.5);
+}
+
+.mode-btn.active {
+  background: white;
+  color: #4c51bf;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* 日期范围选择器 */
+.range-picker {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.range-picker input[type="date"] {
+  padding: 6px 10px;
+  font-size: 13px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+}
+
+.range-picker .range-sep {
+  color: #7f8c8d;
+  font-size: 14px;
+}
+
+.range-picker .days-indicator {
+  font-size: 12px;
+  color: #667eea;
+  background: #eef2ff;
+  padding: 4px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+/* 统计卡片网格 */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 12px;
+  margin: 15px 0;
+}
+
+.stat-card {
+  background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
+  color: #2c3e50;
+  padding: 10px 8px;
+  border-radius: 10px;
+  text-align: center;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+  transition: all 0.2s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(102, 126, 234, 0.15);
+  border-color: #667eea;
+}
+
+.stat-card div:first-child {
+  font-size: 12px;
+  color: #64748b;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.stat-value {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1e293b;
+  line-height: 1.2;
+}
+
+.stat-unit {
+  font-size: 10px;
+  color: #94a3b8;
+  margin-left: 2px;
+  font-weight: 400;
+}
+
+/* 图表容器 */
+.chart-container {
+  position: relative;
+  min-height: 420px;
+  height: auto;
+  margin: 15px 0 25px 0; /* 增加底部边距 */
+  background: #fefefe;
+  border-radius: 10px;
+  padding: 10px;
+  overflow: visible;
+}
+
+.chart-year-label {
+  position: absolute;
+  top: 12px;
+  left: 15px;
+  font-size: 12px;
+  color: #667eea;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 2px 8px;
+  border-radius: 4px;
+  pointer-events: none;
+  z-index: 10;
+  font-weight: 500;
+}
+
+/* 表格样式 */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px; /* 增加顶部边距 */
+  font-size: 13px;
+  border-radius: 8px;
+  overflow: hidden;
+  clear: both; /* 确保清除浮动 */
+}
+
+.data-table th,
+.data-table td {
+  border: 1px solid #e2e8f0;
+  padding: 10px 8px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.data-table th {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  font-weight: 500;
+}
+
+.high-bg {
+  background-color: #fff5f5;
+  color: #e53e3e;
+  font-weight: 600;
+}
+
+/* 当前范围显示 */
+.range-wrapper {
+  text-align: center;
+}
+
+.current-range {
+  text-align: center;
+  background: #eef2ff;
+  padding: 6px 12px;
+  border-radius: 20px;
+  display: inline-block;
+  width: auto;
+  margin: 8px auto;
+  font-size: 12px;
+  color: #4c51bf;
+}
+
+/* 提示信息 */
+.template-note {
+  background-color: #f0f9ff;
+  padding: 14px;
+  border-radius: 10px;
+  margin-top: 20px;
+  font-size: 12px;
+  border-left: 3px solid #667eea;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 25px;
+  color: #a0aec0;
+  font-size: 11px;
+}
+
+/* 加载动画 */
+.loading-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  visibility: hidden;
+  opacity: 0;
+  transition: visibility 0.2s, opacity 0.2s;
+}
+
+.loading-overlay.active {
+  visibility: visible;
+  opacity: 1;
+}
+
+.loading-content {
+  background: white;
+  padding: 25px 35px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.loading-spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #e2e8f0;
+  border-top-color: #667eea;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin: 0 auto 15px auto;
+}
+
+.loading-text {
+  font-size: 14px;
+  color: #2c3e50;
+}
+
+/* 打印样式 */
+@media print {
+  .upload-area,
+  .template-note,
+  .footer,
+  .btn,
+  .month-selector,
+  .file-info,
+  .range-wrapper,
+  .screen-title,
+  .loading-overlay,
+  .edit-icon,
+  .language-switcher,
+  .no-print,
+  button[title="修改时点"] {
+    display: none !important;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background: white;
+  }
+
+  .container {
+    padding: 0;
+    box-shadow: none;
+    background: white;
+    margin-top: 0.5cm; /* 减小上边距 */
+  }
+
+  .print-header {
+    display: block !important;
+    text-align: center;
+    margin-bottom: 5px; /* 减小底部边距 */
+    padding-bottom: 3px;
+    border-bottom: 2px solid #000;
+  }
+
+  .print-header h2 {
+    font-size: 14px; /* 减小字号 */
+    margin: 0 0 2px 0;
+    font-weight: bold;
+    color: #000;
+  }
+
+  .print-header .print-subtitle {
+    font-size: 10px; /* 减小字号 */
+    color: #000;
+    margin-top: 0;
+  }
+
+  .stats-grid {
+    break-inside: avoid;
+    margin: 10px 0;
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)) !important;
+    gap: 8px !important;
+  }
+
+  .stat-card {
+    background: white !important;
+    padding: 8px !important;
+    border: 1px solid #ccc !important; /* 浅灰色边框 */
+    color: #000 !important;
+    display: block !important;
+    text-align: center !important;
+    box-shadow: none !important;
+    transform: none !important;
+  }
+
+  .stat-card div:first-child {
+    font-size: 9px !important;
+    color: #000 !important;
+    margin-bottom: 4px !important;
+  }
+
+  .stat-value {
+    font-size: 16px !important;
+    font-weight: bold !important;
+    color: #000 !important;
+  }
+
+  .chart-container {
+    break-inside: avoid;
+    height: 280px;
+    margin: 8px 0;
+  }
+
+  /* 打印时图表图例字体加重 */
+  .chartjs-legend ul li span,
+  .chartjs-legend li span {
+    color: #000 !important;
+    font-weight: bold !important;
+    font-size: 11px !important;
+  }
+
+  /* 打印时图表坐标轴标签加重 */
+  .chart-container text {
+    fill: #000 !important;
+    font-weight: bold !important;
+    font-size: 10px !important;
+  }
+
+  /* 打印时显示数据标签 */
+  .chart-with-datalabels canvas {
+    /* Chart.js 数据标签在打印时自动显示 */
+  }
+
+  /* 强制在打印时显示图表数据标签 */
+  @media print {
+    .chartjs-plugin-datalabels,
+    [data-chartjs-plugin="datalabels"] {
+      display: block !important;
+    }
+  }
+
+  table {
+    font-size: 9.5px;
+    width: 100%;
+    margin-top: 3px; /* 减小与标题的距离 */
+  }
+
+  /* 表头样式优化 */
+  thead {
+    display: table-header-group; /* 每页重复显示表头 */
+  }
+
+  th {
+    background: #d0d0d0 !important;
+    color: #000 !important;
+    font-weight: bold !important;
+    border: 1px solid #000;
+    text-align: center;
+    padding: 4px 3px;
+  }
+
+  td {
+    border: 1px solid #aaa;
+    padding: 4px 3px;
+  }
+
+  tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  /* 避免表格在分页时出现只有表头的情况 */
+  tbody {
+    display: table-row-group;
+  }
+
+  /* 确保表格不会在中间断开 */
+  .data-table {
+    page-break-inside: auto;
+    border-collapse: separate !important; /* 改为 separate 避免边框合并问题 */
+    border-spacing: 0 !important;
+    border: 2px solid #000 !important; /* 外框使用 2px 粗线 */
+  }
+
+  .data-table tr {
+    page-break-inside: avoid;
+    page-break-after: auto;
+  }
+
+  /* 表头使用实线外框 */
+  .data-table thead th {
+    border-top: none !important; /* 移除表头顶边，由表格外框提供 */
+    border-bottom: 2px solid #000 !important;
+    border-left: 1px solid #e2e8f0 !important;
+    border-right: 1px solid #e2e8f0 !important;
+  }
+
+  /* 表头第一个单元格左边框（与外框一致） */
+  .data-table thead th:first-child {
+    border-left: 1px solid #e2e8f0 !important; /* 改为浅灰色，与内部线一致 */
+  }
+
+  /* 表头最后一个单元格右边框（与外框一致） */
+  .data-table thead th:last-child {
+    border-right: 1px solid #e2e8f0 !important; /* 改为浅灰色，与内部线一致 */
+  }
+
+  /* 数据行单元格（使用卡片样式：浅灰色细线） */
+  .data-table tbody td {
+    border: 1px solid #e2e8f0 !important; /* 使用卡片的边框颜色 #e2e8f0 */
+  }
+
+  /* 最后一行的底部边框（使用单线，避免双线） */
+  .data-table tbody tr:last-child td {
+    border-bottom: 1px solid #e2e8f0 !important; /* 最后一行底部使用 1px 浅灰色，与内部线一致 */
+  }
+
+  /* 如果第一页只有表头，强制推到下一页 */
+  h3 {
+    break-inside: avoid;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-size: 13px;
+    font-weight: bold;
+    color: #000;
+    text-align: center;
+  }
+
+  /* 确保打印标题在每页显示 */
+  .print-header {
+    break-after: avoid; /* 避免标题后强制分页 */
+    break-inside: avoid;
+    margin-bottom: 5px; /* 减小底部边距 */
+  }
+
+  @page {
+    size: A4 landscape;
+    margin: 1cm 0.5cm 0.8cm 0.5cm;
+    @bottom-right {
+      content: counter(page) " / " counter(pages);
+      font-size: 9px;
+      color: #000;
+    }
+  }
+}
+
+/* 语言切换器响应式样式 */
+.language-switcher {
+  transition: all 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .language-switcher {
+    top: auto !important;
+    bottom: 10px !important;
+    right: 10px !important;
+  }
+}
