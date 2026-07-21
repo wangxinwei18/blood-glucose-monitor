@@ -1,5 +1,9 @@
 # Blood Glucose Monitor
 
+![Build Status](https://github.com/wangxinwei18/blood-glucose-monitor/actions/workflows/build.yml/badge.svg)
+![GitHub Release](https://img.shields.io/github/v/release/wangxinwei18/blood-glucose-monitor?label=release&color=blue)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 血糖监测数据记录显示打印软件 - 用于管理和分析血糖仪导出的数据。
 
 ## 功能特性
